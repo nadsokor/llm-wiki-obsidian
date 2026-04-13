@@ -1,0 +1,9 @@
+.DS_Store
+.obsidian/workspace.json
+.obsidian/workspaces.json
+10_sources/assets/*
+!10_sources/assets/.gitkeep
+30_outputs/*
+!30_outputs/Outputs.md
+90_archive/*
+!90_archive/Archive.md
